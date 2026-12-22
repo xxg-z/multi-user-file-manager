@@ -1,5 +1,3 @@
-# 操作系统期末大作业  多用户文件管理系统
-# 周紫君 Y124304091
 import gi
 gi.require_version("Gtk", "3.0")
 gi.require_version("GdkPixbuf", "2.0")
